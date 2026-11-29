@@ -10,6 +10,11 @@ YoungRessStore.catalog().then((rows) => {
     if (product && typeof product.version === "string") {
       document.querySelectorAll(`[data-version="${id}"]`).forEach((el) => (el.textContent = product.version));
     }
+    // A catalogue can only make a paid plug-in free here (SANTA from December 1st 2026), never change a price.
+    if (product && product.free === true && YoungRessStore.products[id]) {
+      document.querySelectorAll(`[data-price="${id}"], a[href="${id}.html"] .card-price`).forEach((el) => (el.textContent = "Free"));
+      document.querySelectorAll(`[data-buy="${id}"]`).forEach((a) => { a.href = "./#hub"; a.textContent = "Get it free in Aphotic Hub"; });
+    }
   }
 }).catch(() => {});
 
