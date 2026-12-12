@@ -10,8 +10,8 @@ const OLD = 'connect-src https://zxeuoqrnwxopohtcbhep.supabase.co';
 
 // The Worker's answer: published rows, real JSON booleans, no storage paths. Versions are fake so a
 // page can only show them if the catalogue really arrived.
-const ids = ['trinity', 'ironglass', 'air', 'vantavox', 'eq5', 'photic', 'split', 'santa', 'zion', 'sope', 'spool', 'hadal', 'tapeorbit', 'abyss', 'undertow', 'lure', 'tube50', 'trench', 'jermy', 'channel88', 'sounding', 'wavy', 'vent', 'monday'];
-const paid = { ironglass: 33, air: 10, vantavox: 45, photic: 30, santa: 30, sope: 30, hadal: 30, tapeorbit: 20, abyss: 30, tube50: 30, trench: 45, jermy: 50 };
+const ids = ['trinity', 'ironglass', 'air', 'vantavox', 'eq5', 'photic', 'split', 'santa', 'zion', 'sope', 'spool', 'hadal', 'tapeorbit', 'undertow', 'lure', 'tube50', 'trench', 'jermy', 'channel88', 'sounding', 'wavy', 'vent', 'monday'];
+const paid = { ironglass: 33, air: 10, vantavox: 45, photic: 30, santa: 30, sope: 30, hadal: 30, tapeorbit: 20, tube50: 30, trench: 45, jermy: 50 };
 const version = (id) => '9.' + ids.indexOf(id) + '.7';
 const rows = ids.map((id, sort) => ({
   id, name: id.toUpperCase(), tagline: '', features: [], price_label: paid[id] ? '$' + paid[id] : 'Free', version: version(id),
