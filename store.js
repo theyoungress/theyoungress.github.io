@@ -15,6 +15,7 @@ window.YoungRessStore = (() => {
     jermy: Object.freeze({ name: 'JERMY', price: 50, image: 'img/jermy.jpg', description: 'Eight-circuit distortion with a monkey on its display', format: 'Windows VST3 · macOS VST3 and AU' }),
     impact: Object.freeze({ name: 'IMPACT', price: 10, image: 'img/impact.jpg', description: 'Drum processor', format: 'Windows VST3' }),
     smooth: Object.freeze({ name: 'SMOOTH', price: 30, image: 'img/smooth.jpg', description: 'Resonance suppressor', format: 'Windows VST3' }),
+    marlin: Object.freeze({ name: 'MARLIN', price: 10, image: 'img/marlin.jpg', description: 'One-knob FET-style compressor', format: 'Windows VST3' }),
     ballast: Object.freeze({ name: 'ASA-6A', price: 30, image: 'img/ballast.jpg', description: 'Variable-mu tube limiter', format: 'Windows VST3' }),
   });
   async function catalog() {
